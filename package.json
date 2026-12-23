@@ -8,7 +8,7 @@
 	"icon": "media/icon.png",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/lewiswigmore/open-wire"
+		"url": "https://github.com/lew155s/open-wire"
 	},
 	"engines": {
 		"vscode": "^1.95.0"
